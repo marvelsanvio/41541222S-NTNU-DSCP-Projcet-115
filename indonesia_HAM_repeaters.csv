@@ -1,0 +1,55 @@
+Station_Name,Organization,City_Location,Province,Island_Group,Band,Frequency_MHz,Duplex,Offset_MHz,Tone_Hz,Mode,Emergency_Priority
+NAT-VHF-CALL,National Band Plan,Nationwide,All,Nationwide,VHF,145,None,0,None,FM,High
+NAT-UHF-CALL,National Band Plan,Nationwide,All,Nationwide,UHF,431,None,0,None,FM,High
+ORDA-NAD,ORARI,Banda Aceh,Aceh,Sumatra,VHF,146.88,-,0.6,88.5,FM,High
+ORLOK-ACEH-UTARA,ORARI,Lhokseumawe,Aceh,Sumatra,VHF,146.26,-,0.6,88.5,FM,Medium
+ORLOK-BIREUEN,ORARI,Bireuen,Aceh,Sumatra,VHF,146.36,-,0.6,88.5,FM,Medium
+ORLOK-LANGSA,ORARI,Langsa,Aceh,Sumatra,VHF,146.06,-,0.6,88.5,FM,Medium
+YH6HAT,ORARI,Medan,North Sumatra,Sumatra,VHF,147.17,+,0.6,88.5,FM,High
+ORLOK-NIAS,ORARI,Gunung Sitoli,North Sumatra,Sumatra,VHF,146.69,-,0.6,None,FM,High
+ORLOK-SINGGALANG,ORARI,Gn. Singgalang (Bukittinggi),West Sumatra,Sumatra,VHF,146.26,+,0.6,88.5,FM,High
+ORLOK-PADANG,ORARI,Padang,West Sumatra,Sumatra,VHF,146.26,+,0.6,88.5,FM,High
+YC4ZZR,ORARI,Martapura / Tj. Enim,South Sumatra,Sumatra,VHF,146.76,-,0.6,88.5,FM,Medium
+ORDA-BABEL,ORARI,Pangkal Pinang,Bangka Belitung,Sumatra,VHF,146.64,-,0.6,88.5,FM,Medium
+ORDA-DKI-VHF,ORARI,Central Jakarta (BNI 46),DKI Jakarta,Java,VHF,146.66,-,0.6,88.5,FM,High
+ORDA-DKI-EMERG,ORARI,Jakarta Emergency Net,DKI Jakarta,Java,VHF,147,-,0.6,88.5,FM,High
+YH1RIR,ORARI,South Jakarta,DKI Jakarta,Java,VHF,146.94,-,0.6,88.5,FM,High
+ORLOK-JAKPUS,ORARI,Central Jakarta (Gajah Mada),DKI Jakarta,Java,VHF,146.82,-,0.6,88.5,FM,Medium
+ORLOK-JAKUT,ORARI,North Jakarta,DKI Jakarta,Java,VHF,146.7,-,0.6,88.5,FM,Medium
+ORLOK-JAKTIM,ORARI,East Jakarta (Kalimalang),DKI Jakarta,Java,VHF,146.86,-,0.6,88.5,FM,Medium
+ORDA-DKI-UHF,ORARI,Central Jakarta,DKI Jakarta,Java,UHF,437.9,-,5,88.5,FM,High
+YH0ARZ,ORARI,Jakarta DMR Node,DKI Jakarta,Java,UHF,432.96,+,5,CC 0,DMR,Medium
+YH1RIRI-JKT,ORARI,Jakarta UHF Link,DKI Jakarta,Java,UHF,434.5,-,5,88.5,FM,Medium
+RAPI-PACUL1,RAPI,Jakarta Relief Net,DKI Jakarta,Java,VHF,142.02,+,1.5,None,FM,High
+RAPI-DKI-2,RAPI,DKI Jakarta Disaster Net,DKI Jakarta,Java,VHF,142.08,+,1.5,None,FM,High
+ORDA-BANTEN-VHF,ORARI,Serang,Banten,Java,VHF,146.8,-,0.6,88.5,FM,High
+ORLOK-TANGSEL,ORARI,Tangerang Selatan,Banten,Java,VHF,146.94,-,0.6,88.5,FM,Medium
+RAPI-TANGSEL,RAPI,Tangerang Selatan,Banten,Java,VHF,142.96,-,2,None,FM,High
+ORDA-BANTEN-CGK,ORARI,Soekarno-Hatta Airport Area,Banten,Java,UHF,438.64,-,5,88.5,FM,High
+ORLOK-BOGOR-SLK,ORARI,Bogor (Gn. Salak),West Java,Java,VHF,146.64,-,0.6,88.5,FM,High
+YH1ABR,ORARI,Bogor (Puncak),West Java,Java,VHF,146.9,-,0.6,None,FM,High
+ORDA-JABAR-TP,ORARI,Bandung (Tangkuban Perahu),West Java,Java,VHF,146.72,-,0.6,88.5,FM,High
+ORDA-JABAR-UHF,ORARI,Bandung (Tangkuban Perahu),West Java,Java,UHF,434.54,-,5,88.5,FM,High
+ORLOK-GARUT,ORARI,Garut,West Java,Java,VHF,146.62,-,0.6,88.5,FM,Medium
+ORLOK-SUKABUMI,ORARI,Sukabumi,West Java,Java,VHF,146.78,-,0.6,88.5,FM,Medium
+ORLOK-PANGANDARAN,ORARI,Pangandaran (Tsunami Coast),West Java,Java,VHF,146.86,-,0.6,88.5,FM,High
+ORDA-JATENG-TLM,ORARI,Semarang / Magelang (Gn. Telomoyo),Central Java,Java,VHF,146.88,-,0.6,88.5,FM,High
+ORDA-JATENG-PRH,ORARI,Wonosobo (Gn. Prahu),Central Java,Java,VHF,146.94,-,0.6,88.5,FM,High
+ORLOK-SOLO,ORARI,Surakarta (Solo),Central Java,Java,VHF,146.68,-,0.6,88.5,FM,Medium
+ORLOK-PEMALANG,ORARI,Pemalang (Gn. Slamet),Central Java,Java,UHF,434.56,-,5,None,FM,High
+ORDA-DIY,ORARI,Yogyakarta (Merapi / Pathuk),DI Yogyakarta,Java,VHF,146.9,-,0.6,88.5,FM,High
+ORLOK-DIY-UHF,ORARI,Yogyakarta (Telomoyo Link),DI Yogyakarta,Java,UHF,434.88,-,5,None,FM,Medium
+ORLOK-SIDOARJO,ORARI,Sidoarjo,East Java,Java,VHF,146.66,-,0.6,88.5,FM,Medium
+ORLOK-BANYUWANGI,ORARI,Banyuwangi,East Java,Java,VHF,146.78,-,0.6,88.5,FM,Medium
+ORDA-JATIM-BROMO,ORARI,Sidoarjo / Bromo (Java-Bali Link),East Java,Java,UHF,438.55,-,5,91.5,FM,High
+ORDA-BALI-VHF,ORARI,Denpasar / Kintamani,Bali,Bali & Nusa Tenggara,VHF,146.88,-,0.6,88.5,FM,High
+ORDA-BALI-LINK,ORARI,Penanjakan (Bali-Java Link),Bali,Bali & Nusa Tenggara,UHF,433.525,+,5,88.5,FM,High
+YH7AAR,ORARI,Pontianak (ORDA Kalbar),West Kalimantan,Kalimantan,VHF,147.22,+,0.6,88.5,FM,High
+YH7AARU,ORARI,Pontianak (Hotel Mahkota),West Kalimantan,Kalimantan,UHF,432.52,+,5,88.5,FM,Medium
+YH7AFR,ORARI,Sanggau,West Kalimantan,Kalimantan,VHF,146.63,-,0.6,88.5,FM,Medium
+YH7AOR,ORARI,Singkawang,West Kalimantan,Kalimantan,VHF,146.85,-,0.6,88.5,FM,Medium
+YH7AER,ORARI,Mempawah,West Kalimantan,Kalimantan,VHF,146.65,-,0.6,88.5,FM,Medium
+RB-SINJAI,ORARI,Sinjai Bulukumba,South Sulawesi,Sulawesi,VHF,146.225,+,0.6,103.5,FM,High
+YB8ZM,ORARI,Palu (ORDA Sulteng),Central Sulawesi,Sulawesi,VHF,145.15,None,0,None,FM,High
+YC8ZMB,ORARI,Donggala (Tsunami Zone),Central Sulawesi,Sulawesi,VHF,145.25,None,0,None,FM,High
+YC8ZMC,ORARI,Poso,Central Sulawesi,Sulawesi,VHF,145.35,None,0,None,FM,Medium
