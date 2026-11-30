@@ -6,9 +6,12 @@ Hi, I'm Marvel from NTNU Department of Physics, international group. This reposi
 This project will be focused on the HAM repeaters in Indonesia and therefore the dataset used for the program will be drawn from independent data collection from several sources.
 I've noticed that in my home country, Indonesia. Not only the distribution of wealth, but also communication infrastructure between the different major islands are severely lopsided to the island of Java and uneven across the Indonesian archipelago.
 
+
 # Sources used for dataset
+
 - Repeaterbook.com Crowd-sourced active repeater frequencies, offsets, CTCSS tones, and DMR color codes.
 - Komdigi/Kominfo Reg. No. 17/2018: Official national calling/distress frequencies (`145.000 MHz` VHF and `431.000 MHz` UHF) and standard repeater sub-band splits.
+
 Repeater frequencies across the regions Sumatra, Java, Bali, Kalimantan, and Sulawesi:
 - ordasumut.or.id
 - ordakalbar.com
